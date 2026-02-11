@@ -1,6 +1,6 @@
 {
   "name": "Tray Icons: Pinned",
-  "description": "Tray Icons extension with improved stability. Fork of Tray Icons: Reloaded with fixes for icon displacement issues (VPN connection, screen lock/unlock). Supports pinning specific icons to always stay on top.",
+  "description": "Tray Icons extension with improved stability. Fork of Tray Icons: Reloaded. Supports pinning specific icons to always stay on top.",
   "uuid": "tray-icons-pinned@elkh510.github.io",
   "url": "https://github.com/elkh510/tray-icons-pinned",
   "settings-schema": "org.gnome.shell.extensions.trayIconsPinned",
