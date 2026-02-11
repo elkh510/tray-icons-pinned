@@ -28,7 +28,7 @@ This is a fork of [Tray Icons: Reloaded](https://github.com/MartinPL/Tray-Icons-
 
 ```bash
 # Clone the repository
-git clone https://github.com/elgranr/tray-icons-pinned.git
+git clone https://github.com/elkh510/tray-icons-pinned.git
 
 # Build and install
 cd tray-icons-pinned
@@ -48,7 +48,7 @@ cd tray-icons-pinned
 Open GNOME Extensions app or run:
 
 ```bash
-gnome-extensions prefs tray-icons-pinned@elgranr.github.io
+gnome-extensions prefs tray-icons-pinned@elkh510.github.io
 ```
 
 ## Supported GNOME Versions
