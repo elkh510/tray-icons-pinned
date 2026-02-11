@@ -1,0 +1,30 @@
+.TrayIndicatorPopup {
+	min-width: auto;
+}
+
+.tray-icons-box {
+	/* spacing is set via inline style from settings */
+}
+
+.tray-icon-button {
+	border-radius: 4px;
+}
+
+.tray-icon-button:hover {
+	background-color: rgba(255, 255, 255, 0.1);
+}
+
+.TrayIndicatorPopup .popup-menu-ornament {
+	width: 0;
+}
+
+.TrayIndicatorPopup StButton {
+	border-radius: 6px;
+	transition-property: background-color;
+	transition-duration: 0.1s;
+	transition-timing-function: linear;
+}
+
+.TrayIndicatorPopup StButton:hover {
+	background-color: rgba(255, 255, 255, 0.1);
+}
